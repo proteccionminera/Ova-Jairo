@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OVA – Inteligencia Artificial</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- HEADER / NAV -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo-block">
+        <span class="logo-tag">OVA</span>
+        <span class="logo-title">Inteligencia Artificial</span>
+      </div>
+      <nav class="main-nav">
+        <a href="#introduccion">Introducción</a>
+        <a href="#historia">Historia</a>
+        <a href="#tipos">Tipos</a>
+        <a href="#aplicaciones">Aplicaciones</a>
+        <a href="#etica">Ética</a>
+        <a href="#videos">Videos</a>
+        <a href="quiz.html" class="nav-cta">Evaluación →</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content reveal">
+      <p class="hero-kicker">Objeto Virtual de Aprendizaje</p>
+      <h1 class="hero-title">Inteligencia<br/><em>Artificial</em></h1>
+      <p class="hero-subtitle">
+        Una exploración académica sobre los fundamentos, la historia, las aplicaciones
+        y los dilemas éticos de la tecnología que está redefiniendo nuestro mundo.
+      </p>
+      <div class="hero-meta">
+        <span>Nivel: Educación Superior</span>
+        <span>·</span>
+        <span>Duración estimada: 60 min</span>
+        <span>·</span>
+        <span>Incluye evaluación</span>
+      </div>
+      <a href="#introduccion" class="btn-primary">Comenzar el recorrido</a>
+    </div>
+    <div class="hero-decoration">
+      <div class="deco-circle c1"></div>
+      <div class="deco-circle c2"></div>
+      <div class="deco-grid"></div>
+    </div>
+  </section>
+
+  <!-- OBJETIVOS -->
+  <section class="objetivos-section reveal">
+    <div class="container">
+      <div class="section-label">Al finalizar este OVA</div>
+      <h2 class="section-title">Objetivos de aprendizaje</h2>
+      <div class="objetivos-grid">
+        <div class="objetivo-card">
+          <div class="obj-number">01</div>
+          <p>Comprender los conceptos fundamentales de la Inteligencia Artificial y su alcance.</p>
+        </div>
+        <div class="objetivo-card">
+          <div class="obj-number">02</div>
+          <p>Identificar los principales hitos históricos en el desarrollo de la IA.</p>
+        </div>
+        <div class="objetivo-card">
+          <div class="obj-number">03</div>
+          <p>Distinguir los tipos de IA y sus aplicaciones en distintos sectores.</p>
+        </div>
+        <div class="objetivo-card">
+          <div class="obj-number">04</div>
+          <p>Reflexionar críticamente sobre las implicaciones éticas y sociales de la IA.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRODUCCIÓN -->
+  <section class="content-section reveal" id="introduccion">
+    <div class="container two-col">
+      <div class="col-text">
+        <div class="section-label">Módulo 1</div>
+        <h2 class="section-title">¿Qué es la Inteligencia Artificial?</h2>
+        <p>
+          La <strong>Inteligencia Artificial (IA)</strong> es una rama de la informática que busca
+          crear sistemas capaces de realizar tareas que normalmente requieren inteligencia humana.
+          Estas tareas incluyen el razonamiento, el aprendizaje, la planificación, la percepción
+          y la comprensión del lenguaje natural.
+        </p>
+        <p>
+          El término fue acuñado por <strong>John McCarthy</strong> en 1956, durante la famosa
+          Conferencia de Dartmouth, considerada el nacimiento oficial de la disciplina. Desde entonces,
+          la IA ha pasado por múltiples ciclos de entusiasmo y escepticismo, conocidos como
+          <em>"veranos" e "inviernos" de la IA</em>.
+        </p>
+        <p>
+          Hoy en día, gracias al aumento exponencial en la capacidad de cómputo y a la disponibilidad
+          masiva de datos, estamos viviendo una nueva era dorada de la IA, impulsada principalmente
+          por técnicas de <strong>aprendizaje profundo (deep learning)</strong>.
+        </p>
+      </div>
+      <div class="col-aside">
+        <div class="info-box">
+          <div class="info-box-title">Definición formal</div>
+          <blockquote>
+            "La IA es la ciencia e ingeniería de hacer máquinas inteligentes, especialmente
+            programas de computadora inteligentes."
+          </blockquote>
+          <cite>— John McCarthy, 2007</cite>
+        </div>
+        <div class="stat-cards">
+          <div class="stat-card">
+            <div class="stat-num">1956</div>
+            <div class="stat-label">Año de fundación de la disciplina</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">$500B</div>
+            <div class="stat-label">Mercado global proyectado para 2030</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTORIA -->
+  <section class="content-section alt-bg reveal" id="historia">
+    <div class="container">
+      <div class="section-label">Módulo 2</div>
+      <h2 class="section-title">Historia y evolución</h2>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-year">1943</div>
+          <div class="tl-content">
+            <strong>Primeras neuronas artificiales</strong> — McCulloch y Pitts publican el primer
+            modelo matemático de una neurona artificial, sentando las bases del aprendizaje automático.
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">1950</div>
+          <div class="tl-content">
+            <strong>Test de Turing</strong> — Alan Turing propone su célebre prueba de inteligencia
+            en el artículo <em>"Computing Machinery and Intelligence"</em>.
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">1956</div>
+          <div class="tl-content">
+            <strong>Conferencia de Dartmouth</strong> — Nace oficialmente la IA como disciplina.
+            McCarthy, Minsky, Shannon y otros establecen los primeros paradigmas.
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">1997</div>
+          <div class="tl-content">
+            <strong>Deep Blue vence a Kasparov</strong> — La computadora de IBM derrota al campeón
+            mundial de ajedrez, marcando un hito histórico.
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2012</div>
+          <div class="tl-content">
+            <strong>Revolución del deep learning</strong> — AlexNet gana el concurso ImageNet con
+            una ventaja sin precedentes, demostrando el poder de las redes neuronales profundas.
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2022</div>
+          <div class="tl-content">
+            <strong>IA generativa masiva</strong> — ChatGPT alcanza 100 millones de usuarios en
+            dos meses, democratizando el acceso a modelos de lenguaje avanzados.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPOS DE IA -->
+  <section class="content-section reveal" id="tipos">
+    <div class="container">
+      <div class="section-label">Módulo 3</div>
+      <h2 class="section-title">Tipos de Inteligencia Artificial</h2>
+      <p class="section-intro">
+        La IA se puede clasificar según su capacidad y su función. Comprender estas categorías
+        es esencial para entender el estado actual y futuro de la tecnología.
+      </p>
+      <div class="tipos-grid">
+        <div class="tipo-card">
+          <div class="tipo-icon">◎</div>
+          <h3>IA Estrecha (ANI)</h3>
+          <p>
+            También llamada IA débil, está diseñada para realizar una tarea específica.
+            Ejemplos: reconocimiento facial, filtros de spam, recomendaciones de Netflix.
+            <strong>Es el tipo de IA que existe hoy.</strong>
+          </p>
+        </div>
+        <div class="tipo-card">
+          <div class="tipo-icon">◈</div>
+          <h3>IA General (AGI)</h3>
+          <p>
+            Una IA hipotética capaz de realizar cualquier tarea cognitiva que pueda hacer
+            un humano. Aún no existe, pero es el objetivo a largo plazo de muchos
+            investigadores.
+          </p>
+        </div>
+        <div class="tipo-card">
+          <div class="tipo-icon">◉</div>
+          <h3>Superinteligencia (ASI)</h3>
+          <p>
+            Una IA que superaría la inteligencia humana en todos los aspectos. Es un
+            concepto teórico que genera intensos debates filosóficos y éticos sobre el
+            futuro de la humanidad.
+          </p>
+        </div>
+        <div class="tipo-card">
+          <div class="tipo-icon">⬡</div>
+          <h3>Machine Learning</h3>
+          <p>
+            Subrama de la IA donde los sistemas aprenden a partir de datos sin ser
+            programados explícitamente. Incluye aprendizaje supervisado, no supervisado
+            y por refuerzo.
+          </p>
+        </div>
+        <div class="tipo-card">
+          <div class="tipo-icon">⬢</div>
+          <h3>Deep Learning</h3>
+          <p>
+            Utiliza redes neuronales artificiales con múltiples capas para analizar datos
+            complejos como imágenes, audio y texto. Es la base de los modelos de IA más
+            avanzados de la actualidad.
+          </p>
+        </div>
+        <div class="tipo-card">
+          <div class="tipo-icon">⬟</div>
+          <h3>IA Generativa</h3>
+          <p>
+            Sistemas capaces de crear contenido nuevo: texto, imágenes, audio y video.
+            Ejemplos: GPT-4, DALL·E, Stable Diffusion y Sora.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APLICACIONES -->
+  <section class="content-section alt-bg reveal" id="aplicaciones">
+    <div class="container">
+      <div class="section-label">Módulo 4</div>
+      <h2 class="section-title">Aplicaciones en el mundo real</h2>
+      <div class="aplicaciones-layout">
+        <div class="aplica-item">
+          <div class="aplica-sector">🏥 Salud</div>
+          <p>Diagnóstico por imagen, descubrimiento de fármacos, medicina personalizada,
+          análisis genómico y sistemas de apoyo a decisiones clínicas.</p>
+        </div>
+        <div class="aplica-item">
+          <div class="aplica-sector">🎓 Educación</div>
+          <p>Tutores inteligentes, evaluación automática, personalización de contenidos,
+          detección de dificultades de aprendizaje y generación de materiales didácticos.</p>
+        </div>
+        <div class="aplica-item">
+          <div class="aplica-sector">🏦 Finanzas</div>
+          <p>Detección de fraude, trading algorítmico, evaluación de crédito, asesores
+          financieros virtuales y análisis de riesgo en tiempo real.</p>
+        </div>
+        <div class="aplica-item">
+          <div class="aplica-sector">🚗 Transporte</div>
+          <p>Vehículos autónomos, optimización de rutas, predicción de demanda de
+          transporte público y sistemas avanzados de asistencia al conductor (ADAS).</p>
+        </div>
+        <div class="aplica-item">
+          <div class="aplica-sector">🌱 Medio Ambiente</div>
+          <p>Predicción del clima, monitoreo de ecosistemas, optimización energética,
+          detección de incendios forestales y modelos de cambio climático.</p>
+        </div>
+        <div class="aplica-item">
+          <div class="aplica-sector">⚖️ Derecho</div>
+          <p>Revisión de contratos, investigación jurídica, predicción de sentencias,
+          detección de cláusulas abusivas y asistencia legal automatizada.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÉTICA -->
+  <section class="content-section reveal" id="etica">
+    <div class="container">
+      <div class="section-label">Módulo 5</div>
+      <h2 class="section-title">Ética e implicaciones sociales</h2>
+      <p class="section-intro">
+        El avance acelerado de la IA plantea preguntas fundamentales sobre la sociedad,
+        la justicia y el futuro del trabajo humano.
+      </p>
+      <div class="etica-grid">
+        <div class="etica-topic">
+          <h3>Sesgo algorítmico</h3>
+          <p>Los sistemas de IA pueden perpetuar y amplificar los sesgos presentes en los datos
+          con los que fueron entrenados, generando discriminación en áreas como la contratación
+          laboral, el crédito bancario o el sistema de justicia penal.</p>
+        </div>
+        <div class="etica-topic">
+          <h3>Privacidad y vigilancia</h3>
+          <p>El reconocimiento facial y el análisis masivo de datos permiten formas de vigilancia
+          sin precedentes, cuestionando los derechos fundamentales y la autonomía individual
+          de los ciudadanos.</p>
+        </div>
+        <div class="etica-topic">
+          <h3>Impacto laboral</h3>
+          <p>La automatización podría desplazar millones de empleos. Sin embargo, también crea
+          nuevas oportunidades. El desafío está en gestionar esta transición de manera justa
+          e inclusiva.</p>
+        </div>
+        <div class="etica-topic">
+          <h3>Desinformación</h3>
+          <p>Los deepfakes y la generación automática de contenido falso representan una amenaza
+          para la democracia y la confianza pública. Detectar y combatir la desinformación se
+          vuelve cada vez más urgente.</p>
+        </div>
+        <div class="etica-topic">
+          <h3>Responsabilidad</h3>
+          <p>¿Quién es responsable cuando una IA toma una decisión errónea? Los marcos legales
+          y éticos actuales aún no están preparados para responder esta pregunta de manera
+          satisfactoria.</p>
+        </div>
+        <div class="etica-topic">
+          <h3>IA y sostenibilidad</h3>
+          <p>El entrenamiento de modelos de IA de gran escala consume cantidades enormes de
+          energía y agua. La comunidad científica trabaja en métodos más eficientes y
+          ecológicamente responsables.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section class="content-section alt-bg reveal" id="videos">
+    <div class="container">
+      <div class="section-label">Recursos audiovisuales</div>
+      <h2 class="section-title">Videos complementarios</h2>
+      <p class="section-intro">
+        Selección de videos académicos y documentales que amplían los temas tratados en este OVA.
+        Se recomienda verlos en el orden propuesto.
+      </p>
+      <div class="videos-grid">
+        <div class="video-card">
+          <div class="video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/ad79nYk2keg"
+              title="¿Qué es la inteligencia artificial?"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="video-info">
+            <div class="video-tag">Introducción</div>
+            <h3>¿Qué es la Inteligencia Artificial?</h3>
+            <p>Una explicación clara y accesible sobre los conceptos básicos de la IA para
+            quienes se acercan por primera vez al tema.</p>
+          </div>
+        </div>
+        <div class="video-card">
+          <div class="video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/aircAruvnKk"
+              title="Redes neuronales explicadas"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="video-info">
+            <div class="video-tag">Técnico</div>
+            <h3>¿Pero qué es una Red Neuronal?</h3>
+            <p>3Blue1Brown explica de forma visual e intuitiva cómo funcionan las redes
+            neuronales, el núcleo del deep learning moderno.</p>
+          </div>
+        </div>
+        <div class="video-card">
+          <div class="video-wrapper">
+            <iframe
+              src="https://www.youtube.com/embed/WXuK6gekU1Y"
+              title="AlphaGo - El documental"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="video-info">
+            <div class="video-tag">Documental</div>
+            <h3>AlphaGo — El documental</h3>
+            <p>La historia del programa de DeepMind que venció al campeón mundial del
+            juego de Go, un hito considerado imposible para la IA.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LECTURA RECOMENDADA -->
+  <section class="content-section reveal">
+    <div class="container">
+      <div class="section-label">Para profundizar</div>
+      <h2 class="section-title">Lecturas recomendadas</h2>
+      <div class="lecturas-list">
+        <div class="lectura-item">
+          <div class="lectura-num">01</div>
+          <div class="lectura-info">
+            <strong>Superintelligence: Paths, Dangers, Strategies</strong>
+            <span>Nick Bostrom (2014) — Oxford University Press</span>
+            <p>Un análisis riguroso sobre los riesgos y oportunidades de una IA de nivel superior.</p>
+          </div>
+        </div>
+        <div class="lectura-item">
+          <div class="lectura-num">02</div>
+          <div class="lectura-info">
+            <strong>Artificial Intelligence: A Modern Approach</strong>
+            <span>Russell & Norvig (4ª ed., 2020) — Prentice Hall</span>
+            <p>El texto de referencia más utilizado en cursos universitarios de IA en todo el mundo.</p>
+          </div>
+        </div>
+        <div class="lectura-item">
+          <div class="lectura-num">03</div>
+          <div class="lectura-info">
+            <strong>Weapons of Math Destruction</strong>
+            <span>Cathy O'Neil (2016) — Crown Publishing</span>
+            <p>Cómo los algoritmos pueden perpetuar la desigualdad y el sesgo en decisiones críticas.</p>
+          </div>
+        </div>
+        <div class="lectura-item">
+          <div class="lectura-num">04</div>
+          <div class="lectura-info">
+            <strong>Human Compatible: Artificial Intelligence and the Problem of Control</strong>
+            <span>Stuart Russell (2019) — Viking</span>
+            <p>Una visión desde la perspectiva de uno de los principales expertos en IA sobre
+            cómo alinear la IA con los valores humanos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA EVALUACIÓN -->
+  <section class="cta-section reveal">
+    <div class="container cta-inner">
+      <div class="cta-text">
+        <h2>¿Estás listo para la evaluación?</h2>
+        <p>
+          Has recorrido los cinco módulos de este OVA. Ahora es el momento de poner a prueba
+          tus conocimientos con una evaluación interactiva de 10 preguntas.
+        </p>
+      </div>
+      <a href="quiz.html" class="btn-primary btn-large">Ir a la evaluación →</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-tag">OVA</span>
+        <span>Inteligencia Artificial</span>
+      </div>
+      <p class="footer-note">
+        Objeto Virtual de Aprendizaje elaborado con fines educativos.
+        Todos los recursos audiovisuales pertenecen a sus respectivos autores.
+      </p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

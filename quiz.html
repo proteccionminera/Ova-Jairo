@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Evaluación – OVA Inteligencia Artificial</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo-block">
+        <span class="logo-tag">OVA</span>
+        <span class="logo-title">Inteligencia Artificial</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">← Volver al contenido</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- QUIZ HERO -->
+  <section class="quiz-hero reveal">
+    <div class="container">
+      <div class="section-label">Evaluación Final</div>
+      <h1 class="section-title">Pon a prueba tu conocimiento</h1>
+      <p class="section-intro">
+        Este cuestionario evalúa los conceptos vistos en los cinco módulos del OVA.
+        Lee cada pregunta con cuidado antes de responder. Tienes un intento por pregunta.
+      </p>
+      <div class="quiz-meta-bar">
+        <span id="q-counter">Pregunta <strong>1</strong> de <strong>10</strong></span>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <span id="score-display">Correctas: <strong>0</strong></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ AREA -->
+  <section class="quiz-section">
+    <div class="container">
+      <div class="quiz-card" id="quiz-card">
+
+        <!-- Pregunta activa -->
+        <div id="question-block">
+          <div class="q-number" id="q-number">01</div>
+          <p class="q-text" id="q-text">Cargando pregunta...</p>
+          <div class="options-list" id="options-list"></div>
+          <div class="q-feedback" id="q-feedback" style="display:none;"></div>
+          <button class="btn-primary btn-next" id="btn-next" style="display:none;">
+            Siguiente pregunta →
+          </button>
+        </div>
+
+        <!-- Resultados finales (oculto al inicio) -->
+        <div id="results-block" style="display:none;">
+          <div class="results-icon" id="results-icon">🎓</div>
+          <h2 class="results-title" id="results-title">Evaluación completada</h2>
+          <div class="results-score" id="results-score"></div>
+          <p class="results-message" id="results-message"></p>
+          <div class="results-breakdown" id="results-breakdown"></div>
+          <div class="results-actions">
+            <button class="btn-primary" id="btn-retry">Intentar de nuevo</button>
+            <a href="index.html" class="btn-secondary">Repasar el contenido</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTRUCCIONES LATERALES -->
+  <section class="quiz-info-section">
+    <div class="container">
+      <div class="quiz-tips-grid">
+        <div class="quiz-tip">
+          <div class="tip-icon">📖</div>
+          <strong>Lee con cuidado</strong>
+          <p>Algunas preguntas tienen opciones muy similares. Analiza cada una antes de responder.</p>
+        </div>
+        <div class="quiz-tip">
+          <div class="tip-icon">✏️</div>
+          <strong>Sin límite de tiempo</strong>
+          <p>Puedes tomarte el tiempo que necesites para reflexionar sobre cada respuesta.</p>
+        </div>
+        <div class="quiz-tip">
+          <div class="tip-icon">🔄</div>
+          <strong>Puedes repetirlo</strong>
+          <p>Si no obtienes el puntaje deseado, puedes reiniciar la evaluación cuantas veces quieras.</p>
+        </div>
+        <div class="quiz-tip">
+          <div class="tip-icon">📚</div>
+          <strong>Repasa el material</strong>
+          <p>Si tienes dudas en alguna pregunta, regresa al OVA y revisa el módulo correspondiente.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-tag">OVA</span>
+        <span>Inteligencia Artificial</span>
+      </div>
+      <p class="footer-note">
+        Evaluación formativa — OVA con fines educativos.
+      </p>
+    </div>
+  </footer>
+
+  <script src="quiz.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
